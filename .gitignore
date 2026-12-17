@@ -1,0 +1,14 @@
+# Godot
+.import/
+export_presets.cfg
+export/
+# C# / .NET
+bin/
+obj/
+*.userprefs
+*.suo
+packages/
+.vs/
+# ОС
+.DS_Store
+Thumbs.db
